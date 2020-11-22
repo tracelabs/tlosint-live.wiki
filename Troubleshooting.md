@@ -1,5 +1,4 @@
-// The virtual machine is running slowly!
-
+# The virtual machine is running slowly!
 See the following links to increase the amount of resources in the virtual machine so that you can run more applications concurrently.
 
 VMWare: https://kb.vmware.com/s/article/1004059 VirtualBox: https://docs.bitnami.com/virtual-machine/faq/administration/increase-memory/ // I can’t install VMWare or VirtualBox on Windows 10
@@ -8,9 +7,11 @@ Windows 10 has a new feature called Credential Guard which stops VMware being in
 
 You may get an error such as this when trying to power on a virtual machine. If so, it means you need to enable virtualization in your BIOS.
 
+![](https://user-images.githubusercontent.com/23207476/99901416-758a8c80-2d06-11eb-9e23-210582475a78.png)
+
 https://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios-or-uefi-firmware/
 
-// The screen is hard to read On high definition monitors the virtual machine may appear to be hard to read. Please refer to this guide:
+# The screen is hard to read On high definition monitors the virtual machine may appear to be hard to read. Please refer to this guide:
 
 https://www.kali.org/docs/general-use/hidpi/
 
