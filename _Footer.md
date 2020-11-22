@@ -1,1 +1,1 @@
-![](https://user-images.githubusercontent.com/23207476/99901868-acae6d00-2d09-11eb-9121-64adcb7d4d44.png) [www.tracelabs.org](www.tracelabs.org)
+[www.tracelabs.org](www.tracelabs.org)
