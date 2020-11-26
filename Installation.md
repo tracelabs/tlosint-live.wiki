@@ -1,43 +1,74 @@
-# Install virtualization software
-To use the Trace Labs OSINT Operating System (OS), you will need to use a Virtual Machine (VM). It is suggested that you install the OS in a VM instead of installing it as your computer’s operating system. You can easily create a snapshot before you start your investigations and rollback to it once the CTF event is over.
+* [Install virtualization software](#install)
+* [Download the OVA](#download)
+* [Import the OVA file into the virtualization software](#import) 
+   * [Virtual Box](#virtualbox)
+   * [VMWare Fusion](#vmwarefusion)
+   * [VMWare Workstation Pro](#vmwareworkstationpro)
+* [Converting the OVA file to QEMU or KVM](#qemu)
 
-You can use VirtualBox or VMWare.
+#  Install virtualization software <a name=“install”/>
 
-If you don’t have a virtualization software, you can download the latest from VirtualBox here: https://www.virtualbox.org/wiki/Downloads
+To use the Trace Labs OSINT VM (Virtual Machine), you will need to use a virtualization software. You can easily create a snapshot before you start your investigations and rollback to it once the Missing Persons Search Party CTF event is over.
 
-If you have VMWare installed, the instructions on how to import the OVA file is found in the sections below. 
+You can use VirtualBox or VMWare as your virtualization software. You also have the option to convert the OVA (Open Virtual Appliance) file to QEMU-KVM disk files. 
 
-# Download the OVA 
-Obtain the OVA from this location https://www.tracelabs.org/trace-labs-osint-vm/ Once downloaded check the hash of the file to ensure that the file you downloaded hasn’t been tampered with. If you have a program that can check file hashes, such as 7-zip this can be done within in Windows Explorer as per the screenshot below:
+If you don’t have a virtualization software, you can download the latest from VirtualBox here:
+https://www.virtualbox.org/wiki/Downloads
 
-![](https://user-images.githubusercontent.com/23207476/99901402-6a376100-2d06-11eb-91f2-4573a1ee9c03.jpg)
+If you have VMWare installed, the instructions on how to import the OVA file are found in the sections below.
 
-# Import the OVA file 
-into the virtualization software Virtual Box You can find instructions on how to do this here: https://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html
 
-VMWare Fusion Step 1: Go to File>Import. Choose the OVA file you’ve downloaded.
+#  Download the OVA <a name=“download”/>
+Obtain the OVA from this location: https://www.tracelabs.org/trace-labs-osint-vm/  
 
-Step 2: Once you’ve selected the OVA file, click Continue.
+Once downloaded check the hash of the file to ensure that the file you downloaded hasn’t been tampered with.
+If you have a program that can check file hashes, such as 7-zip this can be done within in Windows Explorer as per the screenshot below:
+[[images/7-zip_hash.png]]
 
-![](https://user-images.githubusercontent.com/23207476/99901404-6e637e80-2d06-11eb-88c9-88d6d644c771.png)
 
-Step 3: Save the virtual machine.
+#  Import the OVA file into the virtualization software <a name=“import”/>
 
-![](https://user-images.githubusercontent.com/23207476/99901403-6c99bb00-2d06-11eb-874f-c9f48c06d2e1.png)
+### Virtual Box <a name=“virtualbox”/>
+You can find instructions on how to do this here: 
+https://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html
 
-Note: If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.
+### VMWare Fusion <a name=“vmwarefusion”/> 
+**Step 1:** Go to File>Import. Choose the OVA file you’ve downloaded.  
 
-Step 4: If you want to change the default virtual machine settings, click Customize Settings. Otherwise, just click Finish.
+**Step 2:** Once you’ve selected the OVA file, click Continue.  
+[[images/VMWare_Fusion_step_2.png]]
 
-![](https://user-images.githubusercontent.com/23207476/99901405-6f94ab80-2d06-11eb-90e7-d280f4ad2aa6.png)
+**Step 3:** Save the virtual machine.  
+[[images/VMWare_Fusion_step_3.png]]
 
-VMWare Workstation Pro Step 1: Go to File> Open. Select the OVA you have downloaded.
+_**Note:**_ If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.  
+[[images/Retry_OVF_spec_msg_VMWare_Fusion.png]]  
 
-![](https://user-images.githubusercontent.com/23207476/99901407-715e6f00-2d06-11eb-9c3b-1f0c5383020b.png)
+**Step 4:** If you want to change the default virtual machine settings, click Customize Settings. Otherwise, just click Finish.  
+[[images/VMWare_Fusion_Finish.png]]
 
-Step 2: Choose the OVA file you’ve downloaded.
+### VMWare Workstation Pro <a name=“vmwareworkstationpro”/>
+**Step 1:** Go to File> Open. Select the OVA you have downloaded.  
 
-Note: If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.
+**Step 2:** Choose the OVA file you’ve downloaded.  
 
-Step 3: Wait for a few minutes for the importing to complete. Once it is completed, you will see it saved in your VMWare Workstation and you can use the green play button to start it.
+_**Note:**_ If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.  
+[[images/Retry_OVF_spec_msg_VMWare_Workstation.png]]  
+
+**Step 3:** Wait for a few minutes for the importing to complete. Once it is completed, you will see it saved in your VMWare Workstation and you can use the green play button to start it.  
+  
+  
+# Converting the OVA file to QEMU or KVM <a name=“qemu”/>
+ 
+**Step 1:** Extract the files from the OVA:  
+`tar xvf osintvm.ova`  
+_**Note:**_ osintvm.ova refers to the TL OSINT OVA file that you downloaded from Trace Labs' website. 
+
+**Step 2:** You must have QEMU installed to run the qemu img command. You can check if qemu is installed by typing the following command:  
+ `qemu-img -h | tail -n1`  
+
+**Step 3:** To do the actual conversion, you have to convert the vdmk to qcow2 using the following command:  
+`qemu-img convert -O qcow2 osintvm.vdmk osintvm.qcow2 ` 
+
+**Step 4:** Once the image has been created, you can now start a new VM in QEMU and add the disk as the primary hard disk.
 
