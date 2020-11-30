@@ -1,20 +1,62 @@
-# The virtual machine is running slowly!
-See the following links to increase the amount of resources in the virtual machine so that you can run more applications concurrently.
+* [The virtual machine is running slowly!](#slowvm)
+* [I can’t install VMWare or VirtualBox on Windows 10.](#cantinstall)
+* [Intel/AMD Virtualization not enabled in BIOS](#notenabledbios)
+* [The screen is hard to read.](#hardtoread)
+* [Failed to import appliance. Code:  NS_ERROR_INVALID_ARG(0x80070057)](#failedtoimport)
+* [After importing the OVA in VirtualBox, it quits.](#vbquits)
+* [VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)"](#rc1908)
+* [I'm getting an error when trying to use Twint.](#twinterror) 
+* [I can't copy and paste from the host OS to the TL VM in VirtualBox.](#clipboard)
 
-VMWare: https://kb.vmware.com/s/article/1004059 VirtualBox: https://docs.bitnami.com/virtual-machine/faq/administration/increase-memory/ // I can’t install VMWare or VirtualBox on Windows 10
+# The virtual machine is running slowly! <a name=“slowvm”/>
 
-Windows 10 has a new feature called Credential Guard which stops VMware being installed. You may want to refer to the following Microsoft article. https://support.microsoft.com/en-au/help/3204980/virtualization-applications-do-not-work-together-with-hyper-v-device-g // Intel/AMD Virtualization not enabled in BIOS
+Check the following links to increase the amount of resources in the virtual machine so that you can run more applications concurrently.  
 
-You may get an error such as this when trying to power on a virtual machine. If so, it means you need to enable virtualization in your BIOS.
+**VMWare:** https://kb.vmware.com/s/article/1004059  
 
-![](https://user-images.githubusercontent.com/23207476/99901416-758a8c80-2d06-11eb-9e23-210582475a78.png)
+**VirtualBox:** https://docs.bitnami.com/virtual-machine/faq/administration/increase-memory/  
+  
+  
+# I can’t install VMWare or VirtualBox on Windows 10. <a name=“cantinstall”/>
 
-https://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios-or-uefi-firmware/
+Windows 10 has a new feature called Credential Guard which stops VMware being installed. You may want to refer to the following Microsoft article: 
+https://support.microsoft.com/en-au/help/3204980/virtualization-applications-do-not-work-together-with-hyper-v-device-g  
+  
+  
+# Intel/AMD Virtualization not enabled in BIOS <a name=“notenabledbios”/>
 
-# The screen is hard to read On high definition monitors the virtual machine may appear to be hard to read. Please refer to this guide:
+You may get an error such as this when trying to power on a virtual machine.  
+[[images/VirtualBox_virtualization.png]]  
+If so, it means you need to enable virtualization in your BIOS. https://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios-or-uefi-firmware/  
+  
+  
+# The screen is hard to read. <a name=“hardtoread”/>
+On high definition monitors the virtual machine may appear to be hard to read. Please refer to this guide: https://www.kali.org/docs/general-use/hidpi/  
+  
 
-https://www.kali.org/docs/general-use/hidpi/
+# Failed to import appliance. Code:  NS_ERROR_INVALID_ARG(0x80070057) <a name=“failedtoimport”/>
+If you encounter a message in VirtualBox that it failed to import appliance, there is not enough space on the disk. Refer to the VM specs and make sure there’s enough hard disk space.  
+  
+  
+# After importing the OVA in VirtualBox, it quits. <a name=“vbquits”/>
+The message below is from an older version of VirtualBox. The current OVA is compatible with VirtualBox version 6.1.16. Update your version of VirtualBox.   
+[[images/Virtual_Box_v6_1_14_Quit.png]] 
+  
+  
+# VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)" <a name="rc1908"/>
+If it is the first time that you are using VirtualBox on your Mac OS, you may encounter this error message when you're setting up your first VM. This means that the privacy settings in your Mac OS is preventing the Virtual Box application from loading. You need to go do the following:  
+**Step 1:** Go to the System Preferences > Security and Privacy.  
+**Step 2:** Under the General tab of the Security and Privacy settings, you should see text that states "System software from developer "Oracle America, Inc." was blocked from loading.” Click the “Allow” button.  
+[[images/VB_kernel_driver_not_installed_2.png]] 
 
-// Failed to import appliance. Code: NS_ERROR_INVALID_ARG(0x80070057)
 
-If you encounter a message in VirtualBox that it failed to import appliance, there is not enough space on the disk. Refer to the VM specs and make sure there’s enough hard disk space.
+# I'm getting an error when trying to use Twint. <a name="twinterror"/>
+You can run the update from the desktop by installing from Github. Use the following command:  
+`pip3 install --user --upgrade git+https://github.com/twintproject/twint`
+
+
+# I can't copy and paste from the host OS to the TL VM in VirtualBox. <a name="clipboard"/>
+You need to change the clipboard settings to bidirectional.  
+**Step 1:** Go to Settings.  
+**Step 2:** Go to General, then click on the Advanced tab.  
+[[images/Virtual_Box_Clipboard.jpg]]
