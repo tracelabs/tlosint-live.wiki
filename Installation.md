@@ -58,8 +58,9 @@ _**Note:**_ If you encounter the message that the import failed because the OVA 
 **Step 3:** Wait for a few minutes for the importing to complete. Once it is completed, you will see it saved in your VMWare Workstation and you can use the green play button to start it.  
   
   
-# Converting the OVA file to QEMU or KVM <a name=“qemu”/>
- 
+# Converting the OVA file to QEMU or KVM <a name=“qemu”/>   
+If you prefer to use QEMU or KVM, below are the steps to convert the OVA file.  
+  
 **Step 1:** Extract the files from the OVA:  
 `tar xvf osintvm.ova`  
 _**Note:**_ osintvm.ova refers to the TL OSINT OVA file that you downloaded from Trace Labs' website. 
