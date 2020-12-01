@@ -3,7 +3,7 @@ Minor release to address bugs and also to update the OVA to recent Kali packages
 
 **Features added:**
 * New wallpaper
-* Updated Kali packaged
+* Updated Kali packages
 
 **Bugs fixed:**
 * Duplicate icons in "browsers" sub menu
