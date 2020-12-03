@@ -10,6 +10,8 @@ Minor release to address bugs and also to update the OVA to recent Kali packages
 * Fixed Cherrytree launcher
 * Removed OSINT-search (not working)
 
+Special note, please do not run the updater until after using Firefox as this will replace them with the Offensive Security bookmarks.
+
 # 2020.2
 Major update to address correctly linking applications and also the removal of Python2 applications.
 
