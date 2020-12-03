@@ -1,3 +1,4 @@
+* [The OSINT bookmarks are missing from Firefox](#bookmarks)
 * [The virtual machine is running slowly!](#slowvm)
 * [I can’t install VMWare or VirtualBox on Windows 10.](#cantinstall)
 * [Intel/AMD Virtualization not enabled in BIOS](#notenabledbios)
@@ -7,6 +8,12 @@
 * [VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)"](#rc1908)
 * [I'm getting an error when trying to use Twint.](#twinterror) 
 * [I can't copy and paste from the host OS to the TL VM in VirtualBox.](#clipboard)
+
+# The OSINT bookmarks are missing from Firefox <a name=“bookmarks”/>
+
+When creating a new VM, open Firefox up first before running a system update. The system update will override bookmark settings when Firefox hasn't run.
+
+If you don't wish to create a new OVA you can import the bookmarks from here [Trace Labs OSINT bookmarks](https://github.com/5nacks/OSINTBookmarks ) or you may wish to try [OSINT Combine's bookmarks](https://www.osintcombine.com/osint-bookmarks)
 
 # The virtual machine is running slowly! <a name=“slowvm”/>
 
