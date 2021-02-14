@@ -1,4 +1,4 @@
-This virtual machine has the following tools. Click on the name of the tools below to see the relevant documentation.  
+This virtual machine has the following tools. Click on the name of the tools below to see the relevant documentation. The tools are under the Open Source Intelligence folder in the Menu.  
 
 * [Browsers](#browsers)  
 * [Data Analysis Tools](#dataanalysistools) 
@@ -11,11 +11,18 @@ This virtual machine has the following tools. Click on the name of the tools bel
 * [Usernames](#usernames) 
 
 # Browsers<a name=“browsers”/>
-The Chromium and Firefox browsers are installed. When you first open these browsers, you’ll see the following browser extension info page loaded:  
-* [Privacy Badger](https://privacybadger.org/) – this extension automatically blocks invisible trackers.  
-* [Add0n Media Tools](https://add0n.com/media-tools.html) – this extension detects media resources from web pages. This can be used to grab media files like video or photos from a webpage.
-
-Aside from the above, the [EFF HTTPS Everywhere](https://www.eff.org/https-everywhere) extension is also installed to make sure that communications from the browser with major websites are encrypted.
+The Chromium and Firefox browsers are installed. In these browsers, you can see the OSINT Bookmark folder on the toolbar. This folder contains several folders containing bookmarks for web resources:
+1. Company - links to OSINT resources for company-related research.
+2. Domain & IP - links to OSINT resources for domain and IP address-related research.
+3. Email Search - links to OSINT resources for looking up email addresses and other email-related search.
+4. Phone Numbers - links to OSINT resources for phone look-ups.
+5. People - links to OSINT resources for people search sites. 
+6. Maps & Geography - links to OSINT resources to look up maps and locations. 
+7. Search - links to OSINT resources to do text, image, data and video search.
+8. Social Media Tools - links to OSINT resources for doing social media research.
+9. Social Networks - links to different social media sites.
+10. Web History - links to resources to look up historical/previously archived web sites.
+11. User Name Check -  links to OSINT resources to search for user names or user accounts. 
 
 When you click on the Tor Browser for the first time from the applications menu, this will initiate the download and installation of the Tor browser.
 
