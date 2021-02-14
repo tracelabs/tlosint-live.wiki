@@ -5,7 +5,8 @@ This virtual machine has the following tools. Click on the name of the tools bel
 * [Domains](#domains)  
 * [Downloaders](#downloaders)  
 * [Email](#email) 
-* [Frameworks](#frameworks) 
+* [Frameworks](#frameworks)
+* [Note Taking](#notetaking) 
 * [Phone Numbers](#phonenumbers)  
 * [Social Media](#socialmedia) 
 * [Usernames](#usernames) 
@@ -71,17 +72,28 @@ The following tools are installed in the VM:
 * [theHarvester](https://github.com/laramies/theHarvester) - this is a tool for doing open-source reconnaissance on a company's external landscape.
 * [WikiLeaker](https://github.com/jocephus/WikiLeaker) – this is a scraper for domains.
 
+# Note Taking<a name="notetaking"/>
+The following tools are installed in the VM: 
+* [CherryTree](https://www.giuspen.com/cherrytree/) - this is a hierarchical note taking application.
+* [Joplin](https://joplinapp.org/) - this is note taking and to-do application.
+* [Mousepad](https://github.com/codebrainz/mousepad) - this is a simple text editor.
+* [Ristretto Image Viewer](https://github.com/xfce-mirror/ristretto) - this is an application for viewing and scrolling through images.
+
 # Phone Numbers<a name=“phonenumbers”/>
 The following tools are installed in the VM:  
-* [OSINT-Search](https://github.com/am0nt31r0/OSINT-Search) – this tool will search public data repositories using email addresses, phone numbers, domains, IP addresses or URLs. 
+* Phonefy - this tool will check the existence of a phone number against a set of phone number lists associated with malicious activities. This is part of OSRFramework.
 * [PhoneInfoga](https://securityonline.info/phoneinfoga/) – this tool will check if the phone number exists and gather standard information such as country, line type and carrier. It will also check for reputation reports.  
   
 # Social Media<a name=“socialmedia”/> 
 The following tools are installed in the VM:  
 * [Instaloader](https://instaloader.github.io/basic-usage.html) – this is a tool that will download various types of data from an Instagram profile.  
+* Searchfy - this is a tool that performs a query on the platforms include in the OSRFramework.
+* [Tiktok Scraper](https://github.com/drawrowfly/tiktok-scraper) - this is a tool for scraping and downloading information from Tiktok.
 * [Twint](https://github.com/twintproject/twint) – this is a tool that will scrape tweets from Twitter profiles without using the Twitter API.
 
 # Usernames<a name=“usernames”/>
-The following tools are installed in the VM:  
+The following tools are installed in the VM: 
+* Alias Generator - is a tool that tries to create potential nicknames based on the predefined input or information about a person. This is part of OSRFramework.
 * [Sherlock](https://github.com/sherlock-project/sherlock) – this tool will find usernames across different social networks.  
+* [Usufy](https://github.com/i3visio/usufy) - this tool will check whether a username exists in about 300 platforms. This is part of OSRFramework.
 * [WhatsMyName](https://whatsmyname.app/) – this is a [standalone script](https://github.com/WebBreacher/WhatsMyName) that will look up a single username.
