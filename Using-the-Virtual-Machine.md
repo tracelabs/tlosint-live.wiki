@@ -32,35 +32,43 @@ In the Firefox browser, you will find the [OSINT Bookmarks](https://github.com/5
 The following tools are installed in the VM:  
 * [DumpsterDiver](https://github.com/securing/DumpsterDiver) – this command line (CLI) tool will analyze a big volume of data for hardcoded secrets likes keys.  
 * [Exifgrep](http://manpages.ubuntu.com/manpages/bionic/man1/exifgrep.1.html) – this is a shell script that reports on the EXIF data found in an image.  
-* [Exifprobe](http://manpages.ubuntu.com/manpages/precise/man1/exifprobe.1.html) – this tool will read image files and reports on the structure of the files and the metadata contained within the files.  
+* [Exifprobe](http://manpages.ubuntu.com/manpages/precise/man1/exifprobe.1.html) – this tool will read image files and reports on the structure of the files and the metadata contained within the files. 
+* [Exiftool](https://linux.die.net/man/1/exiftool) - this tool will read and write metadata in image, audio and video files. 
 * [Photon](https://github.com/s0md3v/Photon) – this is an CLI-based OSINT web crawler.  
 * [Stegosuite](http://manpages.ubuntu.com/manpages/bionic/man1/stegosuite.1.html) – this is a steganography tool that can be used to hide information in image files.
 
 # Domains<a name=“domains”/> 
-* [Sublist3r](https://github.com/aboul3la/Sublist3r) – is a CLI-based tool that will enumerate subdomains of websites using OSINT.
-
+* [Recon-ng](https://github.com/lanmaster53/recon-ng) - this is a tool for web-based open-source reconnaissance. 
+* [theHarvester](https://github.com/laramies/theHarvester) - this is a tool for doing open-source reconnaissance on a company's external landscape.
+ 
 # Downloaders<a name=“downloaders”/> 
-The following tools are installed in the VM:  
-* [WebHTTrack Website Copier](https://www.linux-magazine.com/Online/Features/WebHTTrack-Website-Copier) – this GUI-based tool will back up complete websites for offline access. Once the offline copies have been made, you can browse the mirrored websites.  
+The following tools are installed in the VM:   
 * [Metagoofil](https://github.com/opsdisk/metagoofil) – this CLI tool will extract metadata of public documents available in the target website.  
-* [Spiderpig](https://github.com/hatlord/Spiderpig) – this CLI tool will harvest metadata by spidering or crawling a website first, then downloading the documents before parsing out data.  
+* [Spiderpig](https://github.com/hatlord/Spiderpig) – this CLI tool will harvest metadata by spidering or crawling a website first, then downloading the documents before parsing out data. 
+* [WebHTTrack Website Copier](https://www.linux-magazine.com/Online/Features/WebHTTrack-Website-Copier) – this GUI-based tool will back up complete websites for offline access. Once the offline copies have been made, you can browse the mirrored websites. 
 * [Youtube-DL](https://github.com/ytdl-org/youtube-dl) – this CLI tool will download videos from YouTube.com and other sites.
 
 # Email<a name=“email”/>
 The following tools are installed in the VM:  
-* [Buster](https://github.com/sham00n/buster) – this tool is for finding information based on email or username. It will get social accounts of an email, breaches involving an email, domains registered using an email, and generate potential email and usernames of a person.  
+* [Buster](https://github.com/sham00n/buster) – this tool is for finding information based on email or username. It will get social accounts of an email, breaches involving an email, domains registered using an email, and generate potential email and usernames of a person. 
+* Checkfy - this command line tool is for finding potential email addresses based on a list of aliases (provided as an argument or from a file). This is part of OSRFramework.
 * [H8mail](https://github.com/khast3x/h8mail) – this tool is for email information and password lookup using different data breach and reconnaissance services.  
 * [Infoga](https://github.com/m4ll0k/Infoga) – this tool is for gathering email account information from different public sources.  
-* [OSINT-Search](https://github.com/am0nt31r0/OSINT-Search) – this tool will search public data repositories using email addresses, phone numbers, domains, IP addresses or URLs. 
+* Mailfy - this command line tool is for checking the existence of an email. This is part of OSRFramework.
 * [theHarvester](https://github.com/laramies/theHarvester) – this tool will gather email, names, subdomains, IPs and URLs using multiple public data sources.  
   
 # Frameworks<a name=“frameworks”/>
 The following tools are installed in the VM:  
 * [FinalRecon](https://github.com/thewhiteh4t/FinalRecon) – this tool is for doing web reconnaissance. It provides header information; SSL certificate information; results of whois lookups, DNS enumeration, sub-domain enumeration, traceroute and others.  
 * [LittleBrother](https://github.com/lulz3xploit/LittleBrother) - this tool is an information collection tool for doing research on a French, Swiss, Luxembourger or Belgian person.  
+* [Maltego](https://www.maltego.com/) - provides a library of transforms for discovery of data from open sources.
+* [Metagoofil](https://github.com/opsdisk/metagoofil) – this CLI tool will extract metadata of public documents available in the target website. 
+* [OnionSearch](https://github.com/megadose/OnionSearch) - this is a search engine for finding contents on the Tor network.
+* [OSRFramework](https://github.com/i3visio/osrframework) - this is a set of libraries developed to perform OSINT collection tasks.
 * [recon-ng](https://github.com/lanmaster53/recon-ng) – this is a reconnaissance framework that can be used to conduct open source web-based reconnaissance.  
 * [sn0int](https://github.com/kpcyrd/sn0int) – this is a semi-automatic OSINT framework that will gather intelligence on a given target.  
 * [Spiderfoot](https://github.com/smicallef/spiderfoot) – this is an OSINT automation tool that gathers intel about IP addresses, domains, e-mail addresses and research the targets from many data sources.  
+* [theHarvester](https://github.com/laramies/theHarvester) - this is a tool for doing open-source reconnaissance on a company's external landscape.
 * [WikiLeaker](https://github.com/jocephus/WikiLeaker) – this is a scraper for domains.
 
 # Phone Numbers<a name=“phonenumbers”/>
