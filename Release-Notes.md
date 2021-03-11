@@ -1,3 +1,18 @@
+# 2020.3
+Major release which includes a new menu, default browser change (Chromium) and a new updater process
+
+**Features Added**
+* New Menu (to avoid conflicts with Offensive Security menu
+* New updating process
+* Exiftool added
+* osrframework added
+* Joplin added
+* Onionsearch added
+* Chromium is the default browser
+
+**Bugs fixed:**
+Terminal not loading correctly is fixed with new version of Kali (Kali issue)
+
 # 2020.2.1
 Minor release to address bugs and also to update the OVA to recent Kali packages.
 
