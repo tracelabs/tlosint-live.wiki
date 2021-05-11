@@ -1,3 +1,4 @@
+* [I have forgotten the password](#forgotpass)
 * [The OSINT bookmarks are missing from Firefox](#bookmarks)
 * [The virtual machine is running slowly!](#slowvm)
 * [I can’t install VMWare or VirtualBox on Windows 10.](#cantinstall)
@@ -8,6 +9,11 @@
 * [VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)"](#rc1908)
 * [I'm getting an error when trying to use Twint.](#twinterror) 
 * [I can't copy and paste from the host OS to the TL VM in VirtualBox.](#clipboard)
+
+# I have forgotten the password for the VM <a name="forgotpass"/>
+
+If you changed the password on the VM from the default user - osint password - osint then you can still access the virtual machine by following the instructions contained in this blog:
+https://dannyda.com/2020/01/07/how-to-reset-kali-linux-forgotten-root-password-reset-kali-linux-password-with-single-user-mode/
 
 # The OSINT bookmarks are missing from Firefox <a name=“bookmarks”/>
 
