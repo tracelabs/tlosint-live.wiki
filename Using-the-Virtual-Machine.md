@@ -1,5 +1,6 @@
 This virtual machine has the following tools. Click on the name of the tools below to see the relevant documentation. The tools are under the Open Source Intelligence folder in the Menu.  
 
+* [Using the Terminal](#terminal)
 * [Browsers](#browsers)  
 * [Data Analysis Tools](#dataanalysistools) 
 * [Domains](#domains)  
@@ -10,6 +11,9 @@ This virtual machine has the following tools. Click on the name of the tools bel
 * [Phone Numbers](#phonenumbers)  
 * [Social Media](#socialmedia) 
 * [Usernames](#usernames) 
+
+# Using the Terminal <a name="terminal">/>
+Many OSINT tools are run through a terminal window rather than via a graphical interface. Please see some excellent instructions on how to use the Linux terminal here: https://youtu.be/eItJq2PCRWc? by OSINTCURIO.US.
 
 # Browsers<a name=“browsers”/>
 The Chromium and Firefox browsers are installed. In these browsers, you can see the OSINT Bookmark folder on the toolbar. This folder contains several folders containing bookmarks for web resources:
