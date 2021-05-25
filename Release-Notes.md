@@ -1,4 +1,4 @@
-# 2021.1 (INCOMING RELEASE)
+# 2021.2 (INCOMING RELEASE)
 Same as 2021.1 but all Kali packages and software have security updates from May 2021
 
 # 2021.1
