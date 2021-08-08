@@ -1,5 +1,5 @@
-# 2021.2 (INCOMING RELEASE)
-Same as 2021.1 but all Kali packages and software have security updates from May 2021
+# 2021.2
+Same as 2021.1 but all Kali packages and software have security updates from July 2021
 
 # 2021.1
 Major release which includes a new menu, default browser change (Chromium) and a new updater process
