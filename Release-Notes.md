@@ -1,3 +1,6 @@
+# 2021.3
+Same as 2021.1 but all Kali packages and software have security updates from November 2021
+
 # 2021.2
 Same as 2021.1 but all Kali packages and software have security updates from July 2021
 
